@@ -1,0 +1,1 @@
+package org.polyfrost.polyblur.client.blur.phosphor; public class PhosphorBlurKt { public static void processLegacy$default(net.minecraft.unmapped.C_64800512 c,kotlin.ranges.IntRange r,int f,Object o){} public static void setUniform(net.minecraft.unmapped.C_64800512 c,String n,float v){} }

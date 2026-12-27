@@ -1,0 +1,1 @@
+package org.polyfrost.polyblur.client.blur.motion; public class WorldCamera { public static WorldCamera INSTANCE; public float getDepthScale(){return 0;} public float getDepthBias(){return 0;} }

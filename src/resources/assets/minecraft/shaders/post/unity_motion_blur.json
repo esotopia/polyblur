@@ -1,0 +1,45 @@
+{
+    "targets": [
+        "swap",
+        "encoded",
+        "mid"
+    ],
+    "passes": [
+        {
+            "name": "polyblur_gamma_encode",
+            "intarget": "minecraft:main",
+            "outtarget": "encoded"
+        },
+        {
+            "name": "unity_motion_blur",
+            "intarget": "encoded",
+            "outtarget": "mid",
+            "uniforms": [
+                {
+                    "name": "Stage",
+                    "values": [
+                        0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "unity_motion_blur",
+            "intarget": "mid",
+            "outtarget": "swap",
+            "uniforms": [
+                {
+                    "name": "Stage",
+                    "values": [
+                        1.0
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "polyblur_gamma_decode",
+            "intarget": "swap",
+            "outtarget": "minecraft:main"
+        }
+    ]
+}

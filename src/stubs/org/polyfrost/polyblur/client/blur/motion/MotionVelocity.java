@@ -1,0 +1,1 @@
+package org.polyfrost.polyblur.client.blur.motion; public class MotionVelocity { public static MotionVelocity INSTANCE; public float[] getReproj(){return null;} public boolean getUsesDepth(){return false;} }

@@ -1,0 +1,1 @@
+package org.polyfrost.polyblur.client.blur.motion; public class WorldDepth { public static WorldDepth INSTANCE; public void capture(net.minecraft.unmapped.C_06196994 fb){} public int getTextureId(){return 0;} }

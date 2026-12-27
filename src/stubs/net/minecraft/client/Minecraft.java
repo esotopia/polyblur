@@ -1,0 +1,1 @@
+package net.minecraft.client; public class Minecraft { public net.minecraft.unmapped.C_76792751 f_58088711; public net.minecraft.unmapped.C_06196994 m_17688331(){return new net.minecraft.unmapped.C_06196994();} public static Minecraft m_20213497(){return new Minecraft();} }
